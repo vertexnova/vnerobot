@@ -1,0 +1,9 @@
+{
+  "id": "planar_demo",
+  "frames": [
+    {"t": 0.0, "state": [0.0, 0.0], "action": [0.0, 0.0], "images": []},
+    {"t": 0.05, "state": [0.0, 0.0], "action": [0.3, -0.2], "images": []},
+    {"t": 0.10, "state": [0.3, -0.2], "action": [0.6, -0.4], "images": []},
+    {"t": 0.15, "state": [0.6, -0.4], "action": [0.9, -0.4], "images": []}
+  ]
+}
